@@ -1,0 +1,14 @@
+D:\W4\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.exe
+D:\W4\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.deps.json
+D:\W4\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.runtimeconfig.json
+D:\W4\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.dll
+D:\W4\ConsoleApp3\bin\Debug\net9.0\ConsoleApp3.pdb
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.GeneratedMSBuildEditorConfig.editorconfig
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.AssemblyInfoInputs.cache
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.AssemblyInfo.cs
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.csproj.CoreCompileInputs.cache
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.dll
+D:\W4\ConsoleApp3\obj\Debug\net9.0\refint\ConsoleApp3.dll
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.pdb
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ConsoleApp3.genruntimeconfig.cache
+D:\W4\ConsoleApp3\obj\Debug\net9.0\ref\ConsoleApp3.dll

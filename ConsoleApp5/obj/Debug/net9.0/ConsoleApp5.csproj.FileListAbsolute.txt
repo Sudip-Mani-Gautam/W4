@@ -1,0 +1,4 @@
+D:\W4\ConsoleApp5\obj\Debug\net9.0\ConsoleApp5.GeneratedMSBuildEditorConfig.editorconfig
+D:\W4\ConsoleApp5\obj\Debug\net9.0\ConsoleApp5.AssemblyInfoInputs.cache
+D:\W4\ConsoleApp5\obj\Debug\net9.0\ConsoleApp5.AssemblyInfo.cs
+D:\W4\ConsoleApp5\obj\Debug\net9.0\ConsoleApp5.csproj.CoreCompileInputs.cache
